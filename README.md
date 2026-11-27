@@ -70,4 +70,4 @@ Após executar o comando, o painel abrirá automaticamente no seu navegador no e
 
 ## 👤 Autor
 
-* **Seu Nome Completo** — Curso / Disciplina (Internet das Coisas - IoT / Unisinos)
+* **Adriano Della Pace Santos** — Pós-Graduação / Disciplina (Internet das Coisas - IoT / Unisinos)
